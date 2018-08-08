@@ -13,6 +13,7 @@
 ## Monitoring
 
  * Datadog
+ * Honeybadger
  * netdata
 
 ## Web / UI Frameworks
