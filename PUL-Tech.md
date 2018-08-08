@@ -49,7 +49,7 @@
 
  * Slack
  * Zoom
- * Google Docs
+ * Google Docs / Team Drives
  * Github Issues
  * SN@P
 
