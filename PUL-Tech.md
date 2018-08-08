@@ -1,0 +1,61 @@
+## Build / Provision / Deploy
+
+ * Packer
+ * Ansible
+ * Capistrano
+ * Hubot
+
+## CI
+
+ * CircleCI
+ * Travis
+
+## Monitoring
+
+ * Datadog
+ * netdata
+
+## Web / UI Frameworks
+
+ * Rails
+ * Drupal
+ * Vue.js
+ * Bootstrap
+ * NGINX
+
+## Data Format Standards
+
+ * IIIF
+ * [Library Data Standards]
+
+## Version Control
+
+ * Git / Github
+
+## Protocols / Messaging
+
+ * RabbitMQ
+ * REST
+
+## Firewall and Load Balancing
+
+ * Kemp
+ * Palo Alto
+
+## Communications
+
+ * Slack
+ * Zoom
+ * Google Docs
+ * Github Issues
+ * SN@P
+
+## OSes
+
+ * Ubuntu 16.04
+ * Ubuntu 18.04
+ * Windows __________
+
+## Change Management
+
+ * 
