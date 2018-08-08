@@ -32,6 +32,8 @@
 ## Version Control
 
  * Git / Github
+ * Github Issues
+ * Waffle.io
 
 ## Protocols / Messaging
 
