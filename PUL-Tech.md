@@ -52,6 +52,8 @@
  * Google Docs / Team Drives
  * Github Issues
  * SN@P
+ * Email
+ * Exchange calendars
 
 ## OSes
 
