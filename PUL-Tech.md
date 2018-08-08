@@ -5,11 +5,14 @@
  * Capistrano
  * Hubot
 
-## CI
+## Continuous Integration / Test Coverage / Code Style
 
  * CircleCI
- * Travis
- * Various tools for enforcing code style, test coverage, etc., like Coveralls, Rubocop, Inch CI, etc.
+ * Travis (CI, legacy only)
+ * Coveralls for test coverage tracking to support high test coverage
+ * Rubocop for Ruby style guidelines enforcement
+ * Inch CI for documentation coverage
+
 
 ## Monitoring
 
