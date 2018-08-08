@@ -9,6 +9,7 @@
 
  * CircleCI
  * Travis
+ * Various tools for enforcing code style, test coverage, etc., like Coveralls, Rubocop, Inch CI, etc.
 
 ## Monitoring
 
